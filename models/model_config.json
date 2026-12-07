@@ -1,0 +1,6 @@
+{
+    "classification_threshold": 0.3,
+    "income_q1": 38400.0,
+    "income_median": 55000.0,
+    "income_q3": 78643.75
+}
